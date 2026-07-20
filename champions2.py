@@ -1,12 +1,8 @@
 #****************************************************************************************************
 #
 # Name: Muamel Al-Ebadi
-# Course: COSC 2110 Computer Languages: Python
-# Assignment: champion2.py
-# Due Date: 02/26/2025
 # Description: This program will display the winning team of each year and which year they won
 #               then allow us to delete, update those team
-# 
 #
 #****************************************************************************************************
 
